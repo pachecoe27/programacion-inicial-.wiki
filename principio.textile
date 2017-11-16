@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Mi personaje the flash</title>
+	<meta charset="UTF-8">
+<style>
+div.container {
+    width: 100%;
+    border: 1px solid gray;
+}
+
+header, footer {
+    padding: 1em;
+    color: yellow;
+    background-color: red;
+    clear: left;
+    text-align: center;
+}
+
+nav {
+    float: center;
+    max-width: 160px;
+    margin: 0;
+    padding: 2em;
+	text-align:left;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+   
+nav ul a {
+    text-decoration: none;
+}
+
+article {
+    margin-left: 170px;
+    border-left: 1px solid gray;
+    padding: 1em;
+    overflow: hidden;
+	background-color:yellow;
+}
+
+.right {
+  background-color:#EDB9B0;
+  float:right;
+  width:20%;
+  padding:15px;
+  margin-top:7px;
+  text-align:center;
+}
+
+* {
+  box-sizing: border-box;
+}
+.menu {
+  float:left;
+  width:20%;
+  text-align:center;
+}
+.menuitem {
+  background-color:#e5e5e5;
+  padding:8px;
+  margin-top:7px;
+}
+.main {
+  float:left;
+  width:60%;
+  padding:0 20px;
+}
+
+</style>
+</head>
+<body background="http://portal.colsanitas.com/portal/html/themes/colsanitas/statics/meditech/images/fondo.jpg">
+	<header>
+	<h1 style="color:yellow;"> Mi personaje de comic: Flash </h1>
+	</header>
+	<article>
+	<header>
+	<h2>Información</h2>
+	</header>
+	<p style="font-size:2vw;">Es un superheroe ficticio que aparece en comics estadounidenses publicados por DC Comics.</p>
+	<p style="font-size:2vw;">El <abbr title="Señor">Sr.</abbr> Gardner Fox y el artista Harry Lampert fueron quienes escribieron la historia.</p>
+	<p style="font-size:2vw;">El Flash original aparecio por primera vez en Flash Comics <mark>#1 (enero de 1940).</mark></p>
+	<p style="font-size:2vw;">Todas las encarnaciones de Flash poseen super velocidad, que incluye la habilidad de correr y moverse extremadamente rapido, usar reflejos sobrehumanos, y aparentemente violar ciertas leyes de la fisica.</p>
+	<p style="font-size:2vw;">Hasta el momento, cuatro personajes diferentes cada uno de los cuales de alguna manera adquirieron el poder de la súper velocidad han asumido la identidad de Flash:</p> 
+	</article>
+	<article>
+	<div class="right">
+		<h3>Pincha en los enlaces</h3>
+		<nav>
+		<ul>
+		<li><a href="https://www.google.es/search?q=Jay+Garrick&source=lnms&tbm=isch&sa=X&ved=0ahUKEwja4d24-LHXAhWDlxoKHdylCtAQ_AUICigB&biw=1440&bih=720#imgrc=Mz8gzASd-xfteM:">Jay Garrick (1940 presente)</a></li>
+		<li><a href="https://www.google.es/search?q=barry+allen&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjH1LLX-LHXAhWGPRoKHRhXD_UQ_AUICigB&biw=1440&bih=720#imgrc=_qVdCicTecT8eM:">Barry Allen (1956 a 1985, 2008 presente)</a></li>
+		<li><a href="https://www.google.es/search?q=wally+west&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiGnJGF-bHXAhXL2BoKHcMZD1kQ_AUICigB&biw=1440&bih=720#imgrc=eK8jgm0TUa5mkM:">Wally West (1986 a 2011, 2016 presente)</a></li>
+		<li><a href="https://www.google.es/search?q=bart+allen&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjO__6k-bHXAhXK2xoKHWtgBpEQ_AUICigB&biw=1440&bih=720#imgdii=Uq6iNlXExIJg3M:&imgrc=XQxaD8eB3tIfUM:">Bart Allen (2006 a 2007)</a></li>
+		<br>
+		<object width="150" height="150" data="./Animacion/2536a177a926b3b3ebc4036188aabe02.gif"></object>
+		</div>
+		</ul>
+		</nav>	
+		<p> 
+		<div style="overflow:auto">
+  <div class="menu">
+    <div class="menuitem"><a href="./personaje.thml.html" target="_blank">Quieres saver mas informacion del personaje principal </a></div>
+	<iframe width="854" height="480" src="https://www.youtube.com/embed/ndvErSCLQIA" frameborder="0" gesture="media" allowfullscreen></iframe>
+	</di>
+		</article>
+		
+<hr/>
+<article>
+<h2>Mas información</h2>
+</a>
+<article>
+<p style="font-size:2vw;">La segunda encarnacion de Flash, Barry Allen, es parte de la Edad de Plata de los Cómics.</p>
+<p style="font-size:2vw;">Cada versión de Flash ha sido un miembro clave de al menos uno de los principales equipos de DC:</p>
+<p style="font-size:2vw;">La tercera encarnación del personaje, Wally West, es el Flash de la edad moderna tras la muerte de Allen.</p>
+<p style="font-size:2vw;">West es el único que sabe dominar la fuerza de la velocidad. Sus poderes superan a los de sus predecesores.</p>
+<p style="font-size:2vw;">La versión de Barry Allen del personaje apareció en una serie de televisión de acción en vivo, titulada simplemente The Flash, en 1990, protagonizada por John Wesley Shipp.</p>
+<p style=text-align: center;"><img src="./Imagenes/flash.jpg" alt="the flash" width"200"></p>
+</article>
+<div style="overflow:auto">
+  <div class="menu">
+    <div class="menuitem"><a href="https://www.youtube.com/watch?v=MGR9l3oL3-Y" target="_blank">Mira el trailer de la serie</a></div>
+	</div>
+</body>
+</html>
+
+
